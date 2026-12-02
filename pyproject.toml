@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bunker-relative-move"
+version = "0.1.0"
+description = "Closed-loop relative motion for skid-steer robots using wheel odometry only"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+keywords = ["robotics", "odometry", "skid-steer", "differential-drive", "motion-control"]
+
+[tool.setuptools]
+py-modules = ["bunker_relative_move"]
