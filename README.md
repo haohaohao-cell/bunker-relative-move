@@ -1,5 +1,9 @@
 # bunker-relative-move
 
+[![tests](https://github.com/haohaohao-cell/bunker-relative-move/actions/workflows/tests.yml/badge.svg)](https://github.com/haohaohao-cell/bunker-relative-move/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+
 Closed-loop relative motion for a skid-steer / tracked robot using **wheel odometry only**.
 No GPS, no LiDAR, no SLAM, no IMU. Pure Python, standard library only.
 
